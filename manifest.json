@@ -1,0 +1,26 @@
+{
+  "name": "WCB SM8 Job, Client and Site Dashboard",
+  "version": "1.0",
+  "iconURL": "https://cdn-icons-png.flaticon.com/512/1828/1828765.png",
+  "supportURL": "https://lana-91004.bubbleapps.io",
+  "supportEmail": "lanawcb@gmail.com ",
+  "oauth": {
+    "scope": "read_customers read_jobs read_customer_contacts"
+  },
+  "actions": [
+    {
+      "name": "View Dashboard",
+      "type": "online",
+      "entity": "job",
+      "iconURL": "https://cdn-icons-png.flaticon.com/512/1828/1828765.png",
+      "actionURL": "https://lana-91004.bubbleapps.io/jobs"
+    },
+    {
+      "name": "View Dashboard",
+      "type": "online",
+      "entity": "company",
+      "iconURL": "https://cdn-icons-png.flaticon.com/512/1828/1828765.png",
+      "actionURL": "https://lana-91004.bubbleapps.io/clients"
+    }
+  ]
+}
